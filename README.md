@@ -1,5 +1,22 @@
-# Vue 3 + TypeScript + Vite
+# themes-switch
 
-This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+基于 Vue 3、TypeScript 和 Vite 的项目，已移除脚手架示例内容，保留空白应用入口。
 
-Learn more about the recommended Project Setup and IDE Support in the [Vue Docs TypeScript Guide](https://vuejs.org/guide/typescript/overview.html#project-setup).
+使用 pnpm 安装依赖并启动开发服务：
+
+```sh
+pnpm install
+pnpm dev
+```
+
+类型检查与生产构建：
+
+```sh
+pnpm build
+```
+
+预览生产构建：
+
+```sh
+pnpm preview
+```
