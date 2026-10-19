@@ -22,7 +22,7 @@ function handleLogin(): void {
   <main class="login-page">
     <section class="login-content" aria-labelledby="login-title">
       <h1 id="login-title">品牌登录</h1>
-      <p class="login-description">选择一个品牌客户，进入演示首页。</p>
+      <p class="login-description">选择一个品牌客户，体验对应主题。</p>
 
       <form class="login-form" @submit.prevent="handleLogin">
         <label for="brand-select">品牌客户</label>

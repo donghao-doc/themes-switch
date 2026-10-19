@@ -1,0 +1,61 @@
+// 原野生活：自然绿
+:root[data-theme="fieldwork"] {
+  --app-color-primary: #2c6653;
+  --app-color-success: #3f8450;
+  --app-color-text: #25372f;
+  --app-color-text-regular: #4b5c51;
+  --app-color-text-secondary: #687a6b;
+  --app-color-text-placeholder: #8a988d;
+  --app-color-background: #f5f8f2;
+  --app-color-surface: #fff;
+  --app-color-border: #d7e1d2;
+  --app-color-fill: #edf2e8;
+  --app-border-radius: 6px;
+
+  // Element Plus 变量在各品牌内独立声明，使用固定值便于单独调整
+  --el-color-primary: #2c6653;
+  --el-color-primary-light-3: #6b9487;
+  --el-color-primary-light-5: #96b3a9;
+  --el-color-primary-light-7: #c0d1cb;
+  --el-color-primary-light-8: #d5e0dd;
+  --el-color-primary-light-9: #eaf0ee;
+  --el-color-primary-dark-2: #235242;
+
+  --el-color-success: #3f8450;
+  --el-color-success-light-3: #79a985;
+  --el-color-success-light-5: #9fc2a8;
+  --el-color-success-light-7: #c5dacb;
+  --el-color-success-light-8: #d9e6dc;
+  --el-color-success-light-9: #ecf3ee;
+  --el-color-success-dark-2: #326a40;
+
+  --el-text-color-primary: #25372f;
+  --el-text-color-regular: #4b5c51;
+  --el-text-color-secondary: #687a6b;
+  --el-text-color-placeholder: #8a988d;
+  --el-text-color-disabled: #8a988d;
+
+  --el-bg-color: #fff;
+  --el-bg-color-page: #f5f8f2;
+  --el-bg-color-overlay: #fff;
+  --el-border-color: #d7e1d2;
+  --el-border-color-light: #e3eae0;
+  --el-border-color-lighter: #ebf0e9;
+  --el-border-color-extra-light: #f3f6f2;
+  --el-border-color-dark: #c6d5c5;
+  --el-border-color-darker: #b5c8b9;
+  --el-border-color-hover: #b5c8b9;
+
+  --el-fill-color: #edf2e8;
+  --el-fill-color-light: #f2f6ef;
+  --el-fill-color-lighter: #f8faf6;
+  --el-fill-color-extra-light: #fbfcfa;
+  --el-fill-color-dark: #dae4d9;
+  --el-fill-color-darker: #c6d6ca;
+  --el-fill-color-blank: #fff;
+
+  --el-disabled-bg-color: #edf2e8;
+  --el-disabled-text-color: #8a988d;
+  --el-disabled-border-color: #e3eae0;
+  --el-border-radius-base: 6px;
+}

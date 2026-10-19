@@ -2,13 +2,13 @@ import { readonly, shallowRef } from 'vue'
 
 /** 演示登录可选择的品牌客户 */
 export interface Brand {
-  /** 当前客户的稳定标识，用于恢复演示身份 */
+  /** 客户稳定标识，同时对应 styles/themes 中的 data-theme 属性值 */
   id: string
   /** 页面展示的中文品牌名称 */
   name: string
 }
 
-/** 所有品牌暂时使用统一视觉样式，仅区分客户身份 */
+/** 可选品牌及其对应的内置主题标识 */
 export const brands: readonly Brand[] = [
   {
     id: 'fieldwork',

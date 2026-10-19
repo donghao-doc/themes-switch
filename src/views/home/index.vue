@@ -59,7 +59,7 @@ function handleLogout(): void {
 
     <section class="home-intro" aria-labelledby="welcome-title">
       <h2 id="welcome-title">欢迎使用品牌工作台</h2>
-      <p>这里展示普通文案与 Element Plus 组件，供后续演示主题切换。</p>
+      <p>普通文案与 Element Plus 组件会随登录品牌切换主题。</p>
     </section>
 
     <section class="home-projects" aria-labelledby="projects-title">

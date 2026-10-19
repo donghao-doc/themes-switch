@@ -9,6 +9,7 @@
   width: min(100%, 360px);
 
   h1 {
+    color: var(--app-color-primary);
     font-size: 24px;
     font-weight: 600;
   }
@@ -16,7 +17,7 @@
 
 .login-description {
   margin-top: 12px;
-  color: var(--el-text-color-secondary);
+  color: var(--app-color-text-secondary);
   font-size: 14px;
   line-height: 1.6;
 }
@@ -37,6 +38,6 @@
 
 .login-note {
   margin-top: 16px;
-  color: var(--el-text-color-secondary);
+  color: var(--app-color-text-secondary);
   font-size: 12px;
 }

@@ -11,6 +11,7 @@
   gap: 16px;
 
   h1 {
+    color: var(--app-color-primary);
     font-size: 22px;
     font-weight: 600;
   }
@@ -26,7 +27,7 @@
 
   p {
     margin-top: 12px;
-    color: var(--el-text-color-secondary);
+    color: var(--app-color-text-secondary);
     font-size: 14px;
     line-height: 1.8;
   }

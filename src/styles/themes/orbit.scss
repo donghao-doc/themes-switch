@@ -1,0 +1,61 @@
+// 星河零售：暖橙色
+:root[data-theme="orbit"] {
+  --app-color-primary: #b65b25;
+  --app-color-success: #69823d;
+  --app-color-text: #453126;
+  --app-color-text-regular: #695143;
+  --app-color-text-secondary: #836b5c;
+  --app-color-text-placeholder: #a59386;
+  --app-color-background: #fff8f1;
+  --app-color-surface: #fffdf9;
+  --app-color-border: #ead8c7;
+  --app-color-fill: #f8eee2;
+  --app-border-radius: 8px;
+
+  // Element Plus 变量在各品牌内独立声明，使用固定值便于单独调整
+  --el-color-primary: #b65b25;
+  --el-color-primary-light-3: #cc8c66;
+  --el-color-primary-light-5: #dbad92;
+  --el-color-primary-light-7: #e9cebe;
+  --el-color-primary-light-8: #f0ded3;
+  --el-color-primary-light-9: #f8efe9;
+  --el-color-primary-dark-2: #92491e;
+
+  --el-color-success: #69823d;
+  --el-color-success-light-3: #96a877;
+  --el-color-success-light-5: #b4c19e;
+  --el-color-success-light-7: #d2dac5;
+  --el-color-success-light-8: #e1e6d8;
+  --el-color-success-light-9: #f0f3ec;
+  --el-color-success-dark-2: #546831;
+
+  --el-text-color-primary: #453126;
+  --el-text-color-regular: #695143;
+  --el-text-color-secondary: #836b5c;
+  --el-text-color-placeholder: #a59386;
+  --el-text-color-disabled: #a59386;
+
+  --el-bg-color: #fffdf9;
+  --el-bg-color-page: #fff8f1;
+  --el-bg-color-overlay: #fffdf9;
+  --el-border-color: #ead8c7;
+  --el-border-color-light: #f0e3d6;
+  --el-border-color-lighter: #f5ebe0;
+  --el-border-color-extra-light: #f9f2ea;
+  --el-border-color-dark: #e5ccb7;
+  --el-border-color-darker: #e0bfa7;
+  --el-border-color-hover: #e0bfa7;
+
+  --el-fill-color: #f8eee2;
+  --el-fill-color-light: #faf3e9;
+  --el-fill-color-lighter: #fcf7f0;
+  --el-fill-color-extra-light: #fefaf4;
+  --el-fill-color-dark: #f1dfcf;
+  --el-fill-color-darker: #ebd1bc;
+  --el-fill-color-blank: #fffdf9;
+
+  --el-disabled-bg-color: #f8eee2;
+  --el-disabled-text-color: #a59386;
+  --el-disabled-border-color: #f0e3d6;
+  --el-border-radius-base: 8px;
+}
